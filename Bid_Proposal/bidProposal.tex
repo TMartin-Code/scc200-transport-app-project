@@ -1,0 +1,157 @@
+\documentclass[12pt,a4paper]{article}
+
+% -----------
+% Packages
+% -----------
+\usepackage[margin=1in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{svg}
+
+% -----------
+% Formatting
+% -----------
+
+\setstretch{1.15}
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{0pt}
+
+\titleformat{\section}
+  {\large\bfseries}
+  {\thesection.}{0.5em}{}
+
+\titleformat{\subsection}
+  {\normalsize\bfseries}
+  {\thesubsection}{0.5em}{}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=magenta,
+    urlcolor=blue,
+    citecolor=black}
+    
+\setlength{\headheight}{14.49998pt}
+
+% -----------
+% Header
+% -----------
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{Software Contract Proposal}
+\rhead{\thepage}
+
+% -----------
+% Title
+% -----------
+\begin{document}
+\begin{titlepage}
+    \centering
+
+    \vspace{0.5cm}
+    \begin{center}
+        \includesvg[width=0.7\linewidth]{SCClogo.svg}
+    \end{center}
+
+    \vspace{1cm}
+    
+    {\large \textbf{\textcolor{gray}{BID PROPOSAL}}}
+
+    \vspace{0.3cm} 
+    \rule{\linewidth}{1.5pt}
+    \vspace{0.5cm}
+
+    {\huge \textbf{\textcolor{BrickRed}{Integrated Regional Transport Application (IRTA)}}} \\[0.4cm]
+
+    \vspace{0.5cm}
+    \rule{\linewidth}{1.5pt}
+
+    \vspace{1.5cm}
+    {\large Prepared For:} \\
+    \vspace{0.2cm}
+    
+    {\large\textbf{The Department of Regional Transport}} \\
+
+    {\large Local Coastal Region Authority} \\
+
+    \vspace{1.5cm}
+
+    \vfill
+
+    \begin{tabular}{rl}
+        \textbf{Proposal ID:} & BID-2026-X89 \\
+        \textbf{Date of Issue:} & January 15, 2026 \\
+        \textbf{Submission Deadline:} & April 2, 2026 \\
+        \textbf{Lead Contractor:} & SCC.200 Group 5-5 \\
+    \end{tabular}
+    
+    \vspace{0.5cm}
+\end{titlepage}
+
+% -----------
+% Table of Contents
+% -----------
+\pagenumbering{roman}
+\pdfbookmark{\contentsname}{contents}
+\tableofcontents
+\clearpage
+
+% -----------
+% Content Starts
+% -----------
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\section{Executive Summary}
+(Provide a high-level overview of the proposed solution, business value, and alignment with the client's objective)
+
+\newpage
+
+\section{Client and Stakeholder Analysis}
+\subsection{Client Overview}
+\begin{itemize}
+    \item Client organizations missions, and goals.
+\end{itemize}
+
+\subsection{Stakeholders Overview}
+\begin{itemize}
+    \item Key stakeholders and decision-makers
+    \item End-users vs economic buyers
+\end{itemize}
+
+\subsection{Current Environment and Challenges}
+\begin{itemize}
+    \item Current Systems, vendors, or contracts.
+    \item Budget signals and procurement constraints
+\end{itemize}
+
+\section{Scope of Work \& Requirements}
+\subsection{Project Scope}
+\subsubsection{In-Scope Items}
+\subsubsection{Out-Of-Scope Items}
+\subsection{Functional Requirements}
+
+
+\section{Compliance, Legal, \& Regulatory Requirements}
+\subsection{Data Protection \& Privacy}
+\subsection{Industry Regulations}
+\subsection{Contractual Considerations}
+
+\section{Competitive Landscape}
+\subsection{Existing Solutions}
+
+\section{Budget \& Cost Structure}
+\subsection{Pricing Model}
+\subsection{Cost Assumptions}
+\subsection{Optional Services}
+
+\appendix
+\section{Appendix A: Glossary}
+\end{document}
