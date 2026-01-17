@@ -14,7 +14,8 @@
 \usepackage{fancyhdr}
 \usepackage[dvipsnames]{xcolor}
 \usepackage{svg}
-
+\usepackage[backend=biber]{biblatex}
+\addbibresource{references.bib}
 % -----------
 % Formatting
 % -----------
@@ -123,14 +124,27 @@ This project endeavours to create an transport application that provides users w
 
 \section{Client and Stakeholder Analysis}
 \subsection{Client Overview}
+
 \begin{itemize}
     \item Client organizations missions, and goals.
 \end{itemize}
+The local coastal region authority spans from Preston to Lancaster, covering Blackpool and the Fylde/Wyre coast.
+
+\begin{figure}
+    \centering
+    \includegraphics[height=8cm]{Bid Proposal Docs/regionMap.png}
+    \caption{A map of the local coastal region from the Signalbox website \cite{signalbox}}
+    \label{fig:signalbox-website}
+\end{figure}
+
 
 \subsection{Stakeholders Overview}
 \begin{itemize}
-    \item Key stakeholders and decision-makers
-    \item End-users vs economic buyers
+    \item \textbf{Key stakeholders and decision-makers:}
+    \item Local Coastal Region Authority
+    \item Transport Companies
+    \item \textbf{End-users vs economic buyers:}
+    \item Commuters/General Public
 \end{itemize}
 
 \subsection{Current Environment and Challenges}
@@ -159,6 +173,11 @@ This project endeavours to create an transport application that provides users w
 \subsection{Cost Assumptions}
 \subsection{Optional Services}
 
+\newpage
+
 \appendix
-\section{Appendix A: Glossary}
+\section{Glossary}
+\section{References}
+\printbibliography[heading=none]
+
 \end{document}
